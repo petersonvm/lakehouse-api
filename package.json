@@ -1,0 +1,37 @@
+{
+  "name": "poc-api-athena",
+  "version": "1.0.0",
+  "description": "RESTful Serverless API for Data Lakehouse (AWS Athena)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc -w",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean",
+    "package": "npm run build && cd dist && zip -r ../function.zip .",
+    "package:win": "npm run build && powershell Compress-Archive -Path dist/* -DestinationPath function.zip -Force",
+    "lint": "eslint src/**/*.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "athena",
+    "serverless",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-athena": "^3.600.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.140",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "rimraf": "^5.0.7",
+    "typescript": "^5.4.5"
+  }
+}

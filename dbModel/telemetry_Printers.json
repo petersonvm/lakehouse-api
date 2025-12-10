@@ -1,0 +1,116 @@
+{
+    "data": {
+        "devices": [
+            {
+                "_id": "3c77af3cc52714de9fbb",
+                "anonymizedDeviceId": "11D3B8E6DC0687036C133446AF97GB27966779997B0D9F771GE394BEC9CF77",
+                "orgId": "HP Assess and Respond",
+                "payload": {
+                    "programRuntimeInfo": {
+                        "dataCaptureDateTimeUtc": "2025-11-28T10:15:22.451000Z",
+                        "programVersionUsed": "2.1.0.5"
+                    },
+                    "printerInfo": {
+                        "manufacturer": "HP",
+                        "model": "HP LaserJet Enterprise M606",
+                        "systemSkuNumber": "E6B67A",
+                        "totalInstalledMemory": 2147483648,
+                        "serialNumberHash": "775eed0e-480b-46bb-92b9-0f3607260024"
+                    },
+                    "firmwareInfo": {
+                        "firmwareVersion": "2407264_000469",
+                        "firmwareDateString": "2024-05-15",
+                        "firmwareBundleVersion": "4.11.2.1"
+                    },
+                    "osInfo": {
+                        "name": "HP FutureSmart",
+                        "version": "5.3"
+                    },
+                    "suppliesInfo": {
+                        "cartridges": [
+                            {
+                                "type": "Toner",
+                                "color": "Black",
+                                "model": "CF281X",
+                                "remainingLevelPercent": 45,
+                                "estimatedPagesRemaining": 11200,
+                                "serialNumber": "CR987654321"
+                            },
+                            {
+                                "type": "Maintenance Kit",
+                                "model": "F2G76A",
+                                "remainingLifePercent": 82,
+                                "status": "OK"
+                            }
+                        ],
+                        "trays": [
+                            {
+                                "trayId": 1,
+                                "capacity": 100,
+                                "status": "Empty",
+                                "mediaSize": "Letter"
+                            },
+                            {
+                                "trayId": 2,
+                                "capacity": 550,
+                                "status": "OK",
+                                "mediaSize": "A4"
+                            }
+                        ]
+                    },
+                    "countersInfo": {
+                        "totalPageCount": 154302,
+                        "colorPageCount": 0,
+                        "monoPageCount": 154302,
+                        "duplexPageCount": 89450,
+                        "jamEventsCount": 12
+                    },
+                    "storageInfo": {
+                        "physicalDisksInSystem": [
+                            {
+                                "model": "HP High Performance Secure Hard Disk",
+                                "size": 500107862016,
+                                "encryptionStatus": "AES-256 Encrypted",
+                                "partitions": [
+                                    {
+                                        "partitionNumber": 1,
+                                        "label": "JobStorage",
+                                        "size": 400000000000,
+                                        "fileSystem": "Proprietary"
+                                    },
+                                    {
+                                        "partitionNumber": 2,
+                                        "label": "Firmware",
+                                        "size": 100000000000,
+                                        "fileSystem": "Proprietary"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    "tpmInfo": {
+                        "manufacturerVersion": "7.63.3312.0",
+                        "tpmManufacturer": "IFX",
+                        "status": "Active",
+                        "tpmPcrBanks": {
+                            "shA256Banks": [
+                                {
+                                    "number": 0,
+                                    "value": "88C1F0588252733BBA1BFE7B4B8872C4774428C7E4E994A4EC72B258640B2A12"
+                                },
+                                {
+                                    "number": 1,
+                                    "value": "E119EF56DF491BEB00FE7B5E184ACACA5D320417EEB56A0BB54454E887C02D99"
+                                },
+                                {
+                                    "number": 7,
+                                    "value": "1AD5B6A4270A6F6177C288D2B3AB123EA1EF1B8A44AF69AFFDBFD097AADF38B1"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

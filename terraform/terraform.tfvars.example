@@ -1,0 +1,29 @@
+# Example terraform.tfvars file
+# Copy this file to terraform.tfvars and fill in your values
+
+project_name     = "poc-api-athena"
+environment      = "dev"
+aws_region       = "us-east-1"
+athena_database  = "medallion_poc"
+athena_workgroup = "primary"
+
+# REQUIRED: Set this to the name of your Data Lake S3 bucket
+data_lake_bucket = "your-data-lake-bucket-name"
+
+# Lambda configuration
+lambda_timeout = 60
+lambda_memory  = 256
+
+# Query configuration
+query_max_retries   = 30
+query_default_limit = 100
+query_max_limit     = 1000
+
+# Path to Lambda deployment package
+lambda_zip_path = "../function.zip"
+
+# Optional: Additional tags
+tags = {
+  Owner       = "your-team"
+  CostCenter  = "your-cost-center"
+}

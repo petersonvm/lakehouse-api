@@ -1,0 +1,1 @@
+{"statusCode":200,"headers":{"Content-Type":"application/json","Access-Control-Allow-Origin":"*","Access-Control-Allow-Methods":"GET, POST, OPTIONS","Access-Control-Allow-Headers":"Content-Type, Authorization"},"body":"{\"success\":true,\"data\":[],\"metadata\":{\"count\":0,\"queryExecutionId\":\"a9525c62-c409-48bc-acb5-02b41860a21d\",\"executionTimeMs\":4237}}"}

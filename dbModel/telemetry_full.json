@@ -1,0 +1,158 @@
+{
+    "data": {
+        "devices": [
+            {
+                "_id": "2b99bf2bb61643cd8eaa",
+                "anonymizedDeviceId": "00C2A9D5CB9576925B0223359E86FA168596568886A9C8E660FD283ADB8BEE66",
+                "orgId": "HP Assess and Respond",
+                "payload": {
+                    "programRuntimeInfo": {
+                        "dataCaptureDateTimeUtc": "2025-11-17T14:08:43.321722Z",
+                        "programVersionUsed": "1.0.11.1"
+                    },
+                    "computerInfo": {
+                        "manufacturer": "HP",
+                        "model": "HP ProDesk 600",
+                        "systemSkuNumber": "2SD35CD",
+                        "totalInstalledPhysicalMemory": 34359738368
+                    },
+                    "biosInfo": {
+                        "version": "Q51 Ver. 01.06.00",
+                        "releaseDateString": "2019-07-30"
+                    },
+                    "osInfo": {
+                        "name": "Microsoft Windows 10 Pro",
+                        "version": "10.0.18362"
+                    },
+                    "cpuInfo": {
+                        "name": "AMD Ryzen 7 5800X"
+                    },
+                    "uefiVariablesInfo": {
+                        "variables": [
+                            {
+                                "name": "SecureBoot",
+                                "vendorGuid": "169f8fac-67a5-4e23-aa6f-21d716845a2e",
+                                "valueLength": 1,
+                                "rawValueBase64": "AQ==",
+                                "attributes": 7
+                            },
+                            {
+                                "name": "BootOrder",
+                                "vendorGuid": "775eed0e-480b-46bb-92b9-0f3607260024",
+                                "valueLength": 10,
+                                "rawValueBase64": "BQABAg==",
+                                "attributes": 7
+                            }
+                        ]
+                    },
+                    "storageInfo": {
+                        "physicalDisksInSystem": [
+                            {
+                                "model": "SAMSUNG MZVLB1T0HALR",
+                                "size": 1024203640320,
+                                "partitions": [
+                                    {
+                                        "partitionNumber": 1,
+                                        "size": 272629760,
+                                        "gptTypeString": "EFI System Partition",
+                                        "logicalVolume": {
+                                            "fileSystem": "FAT32",
+                                            "bitLockerInfo": {
+                                                "bitLockerProtectionStatusText": "Not Encrypted"
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "partitionNumber": 2,
+                                        "size": 900000000000,
+                                        "gptTypeString": "Basic Data Partition",
+                                        "logicalVolume": {
+                                            "fileSystem": "NTFS",
+                                            "bitLockerInfo": {
+                                                "bitLockerProtectionStatusText": "Protection Off"
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    "tpmInfo": {
+                        "manufacturerVersionFull20": "7.85.4555.0",
+                        "tpmManufacturer": "IFX",
+                        "tpmPcrBanks": {
+                            "shA1Banks": [
+                                {
+                                    "number": 0,
+                                    "value": "A8E0BCD9555723EB461863CCB6B468479EE7A4F7"
+                                },
+                                {
+                                    "number": 1,
+                                    "value": "FC674082F0E9CB740C3CC540F21EB8F96DDDCAED"
+                                },
+                                {
+                                    "number": 2,
+                                    "value": "0E820A28AC7F859AB82DD6501DE3070C696AD18D"
+                                },
+                                {
+                                    "number": 3,
+                                    "value": "20956DAE0982D29256BAA17723D6CCB13F8884CF"
+                                },
+                                {
+                                    "number": 4,
+                                    "value": "5737A6FA922140D4376F455162AC3A8B71BAEBAB"
+                                },
+                                {
+                                    "number": 5,
+                                    "value": "5CBE0A2136E1E3C5B4B78E7BE1EFAD78FD598868"
+                                },
+                                {
+                                    "number": 6,
+                                    "value": "918167C5AE4CDAEBB6EC18BE9FE2AD51BA5E0C5C"
+                                },
+                                {
+                                    "number": 7,
+                                    "value": "1948273DBCAAE6AA6B92B77946917C72FB419658"
+                                }
+                            ],
+                            "shA256Banks": [
+                                {
+                                    "number": 0,
+                                    "value": "47B0F0588252733BBA1BFE7B4B8872C4774428C7E4E994A4EC72B258640B2F98"
+                                },
+                                {
+                                    "number": 1,
+                                    "value": "D779EF56DF491BEB00FE7B5E184ACACA5D320417EEB56A0BB54454E887C02D3C"
+                                },
+                                {
+                                    "number": 2,
+                                    "value": "7C28F904BF475DDAC890D4D07776726D0A9CC63310038A3E3A7AA294C048B79D"
+                                },
+                                {
+                                    "number": 3,
+                                    "value": "5DFA243914EF99B6A01DAE3D6BDF89024CF67E65971D60CCF2730665D9F278AF"
+                                },
+                                {
+                                    "number": 4,
+                                    "value": "C75B8520182FA8BCE2FCF2A580D3EAB0F2F98AA6B7C3FD58B0C3B3F84154C3D4"
+                                },
+                                {
+                                    "number": 5,
+                                    "value": "0287E29BC23811E7D3BA220DAE8A013EEE8D451FA82424DB056A8C7F394B5332"
+                                },
+                                {
+                                    "number": 6,
+                                    "value": "7C179DBF3BFD948D78E7E479DE10702891AC3B22C0BD84CD7D17B0F1E95F24C2"
+                                },
+                                {
+                                    "number": 7,
+                                    "value": "9AD5B6A4270A6F6177C288D2B3AB123EA1EF1B8A44AF69AFFDBFD097AADF38A9"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
